@@ -13,7 +13,7 @@ Lunar has been on the far side for a while. Our last official release, 1.7.0 "Si
 
 From the outside it looked like ashes. It never was. (Fun fact: the little ping that Lunar sends home after an install has been called `houston` all along. We were always listening.)
 
-### What we were up to on the far side
+## What we were up to on the far side
 
 Working behind the scenes, in secret, which in our case means in public on [GitHub](https://github.com/lunar-linux), where hardly anybody was looking:
 
@@ -22,13 +22,13 @@ Working behind the scenes, in secret, which in our case means in public on [GitH
 - **The ground crew grew.** Continuous integration builds every contribution, the linter checks it, and since March a new crew member called moonbeam takes version bumps on IRC and turns them into pull requests: more than 1,100 so far.
 - **The ISO kept rolling off the launch pad.** Daily builds since 2017, with serial-console installs, a reworked EFI boot and better partitioning for NVMe drives along the way.
 
-### A new home, and a new face
+## A new home, and a new face
 
 You're reading this on the new lunar-linux.org. The logo that quietly moved onto our GitHub page in 2022 finally has a website to match, and we had a lot of fun building it. Every news post sits on an orbit with the Moon's real phase on the day it was published. The [arrivals board](/#moonbase) shows modules landing in the moonbase as it happens, with the crew member who landed each one. The docs are a flight plan from Earth to the Moon. And if you've ever wondered where Lunar comes from, the [history page](/history) tells the whole story, sorcerers included.
 
 Look at the little moon next to this post, by the way: a waxing crescent, four days after the new moon. A new cycle, just getting started. Seemed fitting.
 
-### Coming soon: Lunar 2.0.0 "Lacus Gaudii"
+## Coming soon: Lunar 2.0.0 "Lacus Gaudii"
 
 Now for the part we've been itching to tell you. Our first official release since 1.7.0 is almost ready for launch, and it gets a big round number: **Lunar 2.0.0**, codename **"Lacus Gaudii"**.
 
@@ -36,7 +36,7 @@ Like every Lunar codename it's a real place on the Moon: Lacus Gaudii, the *Lake
 
 We're not saying more just yet. Keep an eye on this page, warm up your favourite USB stick, and if you can't wait, the [daily build](/download) is already on the pad.
 
-### Before you `lin` anything
+## Before you `lin` anything
 
 If you already run Lunar, update the package manager first:
 
@@ -50,7 +50,7 @@ Releases from v59 onward fetch the moonbase and source mirrors from `https://dow
 lunar set MOONBASE_URL[0] https://download.lunar-linux.org/lunar/
 ```
 
-### Stay in touch
+## Stay in touch
 
 The signal is back, and we intend to keep it that way. Come say hello in [#lunar on Libera.Chat](https://web.libera.chat/#lunar), follow along on [GitHub](https://github.com/lunar-linux), or [join the crew](/docs/contributing). There is always room on board.
 
