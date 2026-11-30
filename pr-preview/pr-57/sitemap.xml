@@ -2725,7 +2725,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/discount/</loc>
-    <lastmod>2025-11-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/dist_detect/</loc>
@@ -3125,7 +3125,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/engrampa/</loc>
-    <lastmod>2024-08-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/enigma/</loc>
@@ -3273,7 +3273,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/extlib/</loc>
-    <lastmod>2023-12-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/extra-cmake-modules/</loc>
@@ -7241,7 +7241,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/libdmtx/</loc>
-    <lastmod>2022-12-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/libdmx/</loc>
@@ -8469,7 +8469,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/libuvc/</loc>
-    <lastmod>2023-08-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/libva/</loc>
@@ -9861,7 +9861,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/mspdebug/</loc>
-    <lastmod>2023-08-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/mtdev/</loc>
@@ -10509,7 +10509,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/ocaml-thread-table/</loc>
-    <lastmod>2023-07-31</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/ocaml-topkg/</loc>
@@ -10593,7 +10593,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/opam/</loc>
-    <lastmod>2024-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/open-iscsi/</loc>
@@ -15060,6 +15060,10 @@
     <lastmod>2026-05-22</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/tio/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/tk/</loc>
     <lastmod>2026-10-12</lastmod>
   </url>
@@ -15525,7 +15529,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/vid.stab/</loc>
-    <lastmod>2025-10-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-57/modules/vifm/</loc>
