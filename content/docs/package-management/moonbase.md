@@ -24,8 +24,8 @@ There are two sections of special significance:
 #### zbeta
 
 Contains modules that are:
-- Downloaded directly from live source code repositories (*-cvs or *-svn modules)
-- Unable to be tested extensively by the Lunar team due to hardware availability or other constraints
+- Track development versions rather than releases
+- Can't be tested extensively by the Lunar team, because of hardware or other constraints
 
 These modules cannot be guaranteed to work at all times on all hardware.
 
@@ -96,18 +96,18 @@ lvu apropos keyword
 
 ### Web Interface
 
-Browse the moonbase online at [lunar-linux.org](http://www.lunar-linux.org/) to see available modules and their details.
+Browse every module, with its version, description and dependencies, on the [Modules](/modules) page.
 
 ## Updating the Moonbase
 
 The moonbase should be updated regularly to get the latest module definitions:
 
 ```bash
-# Update moonbase to latest version
+# Fetch the latest moonbase, then update everything that's out of date
 lunar update
 
-# Just update moonbase without installing updates
-lunar renew
+# Only fetch the latest moonbase, without updating anything
+lin moonbase
 ```
 
 This downloads the latest module definitions from the Lunar Linux servers, ensuring you have access to the newest versions of software packages.
