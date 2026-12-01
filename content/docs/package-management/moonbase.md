@@ -3,7 +3,7 @@ title: "Moonbase"
 description: "Understanding Lunar Linux's package repository structure and organization"
 category: "package-management"
 tags: ["moonbase", "modules", "sections", "repository"]
-lastUpdated: 2026-11-30
+lastUpdated: 2025-12-01
 order: 2
 ---
 
@@ -48,7 +48,7 @@ A module, to be a bit simplistic, is a set of "instructions" to perform a task -
 If we had a module named FooGame that was located in the "games" section of the moonbase, we would find a directory called FooGame at:
 
 ```
-/var/lib/lunar/moonbase/games/FooGame
+/var/lib/lunar/moonbase/other/games/FooGame
 ```
 
 ## Summary
@@ -82,13 +82,16 @@ You can explore the moonbase structure using several methods:
 ls /var/lib/lunar/moonbase/
 
 # List modules in a specific section
-ls /var/lib/lunar/moonbase/games/
+ls /var/lib/lunar/moonbase/other/games/
 
 # View all modules in a section
-lvu section games
+lvu section other/games
 
 # Search for a module
 lvu search keyword
+
+# Search in module names for similar patterns
+lvu apropos keyword
 ```
 
 ### Web Interface
