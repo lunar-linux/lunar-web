@@ -5847,6 +5847,14 @@
     <lastmod>2016-04-30</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/modules/jdk21-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://demo.lunar-linux.org/modules/jdk25-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/modules/jemalloc/</loc>
     <lastmod>2026-09-27</lastmod>
   </url>
