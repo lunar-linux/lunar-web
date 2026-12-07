@@ -1372,7 +1372,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/bctoolbox/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/bcunit/</loc>
@@ -2048,7 +2048,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/clojure/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/clojurescript/</loc>
@@ -4888,7 +4888,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/graphviz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/grep/</loc>
@@ -5300,7 +5300,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/hplip/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/hspell/</loc>
@@ -5548,7 +5548,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/Image-ExifTool/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/Image-Size/</loc>
@@ -7568,7 +7568,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libgtop/</loc>
-    <lastmod>2024-02-17</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libgudev/</loc>
@@ -7596,7 +7596,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libical/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libICE/</loc>
@@ -8500,7 +8500,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libvirt/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libvirt-glib/</loc>
@@ -8956,7 +8956,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/llvm/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/lm_sensors/</loc>
@@ -9472,7 +9472,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mercurial/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mergeant/</loc>
@@ -9812,7 +9812,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mpg123/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mpir/</loc>
@@ -10816,7 +10816,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/ortp/</loc>
-    <lastmod>2026-01-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/os-prober/</loc>
@@ -11288,7 +11288,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/plasma-login-manager/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/plasma-nm/</loc>
@@ -11976,7 +11976,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-idna/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-ifaddr/</loc>
@@ -12412,7 +12412,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-regex/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-reportlab/</loc>
@@ -12640,7 +12640,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-zstandard/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python2/</loc>
@@ -14076,7 +14076,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/slirp4netns/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/slock/</loc>
@@ -14420,7 +14420,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/starship/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/startup-notification/</loc>
@@ -15836,7 +15836,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/wireshark/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/wl-clipboard/</loc>
@@ -16576,7 +16576,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xfce4-screenshooter/</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xfce4-sensors-plugin/</loc>
