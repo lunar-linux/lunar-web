@@ -1260,7 +1260,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/avogadro/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/avogadro-molecules/</loc>
@@ -3291,8 +3291,16 @@
     <lastmod>2020-12-13</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/modules/ExtUtils-Config/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/modules/ExtUtils-Depends/</loc>
     <lastmod>2025-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://demo.lunar-linux.org/modules/ExtUtils-Helpers/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/ExtUtils-PkgConfig/</loc>
@@ -5344,7 +5352,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/HTTP-Daemon/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/HTTP-Date/</loc>
@@ -10116,7 +10124,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/Net-SSLeay/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/net-tools/</loc>
