@@ -3536,7 +3536,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/firefox/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/firefox-bin/</loc>
@@ -4992,7 +4992,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/gtk/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/gtk-chtheme/</loc>
@@ -5684,7 +5684,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/IO-Socket-IP/</loc>
-    <lastmod>2024-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/IO-Socket-SSL/</loc>
@@ -7172,7 +7172,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libcupsfilters/</loc>
-    <lastmod>2025-03-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libcurl-compat/</loc>
@@ -8360,7 +8360,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libtasn1/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/libtatsu/</loc>
@@ -13352,7 +13352,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/rapidjson/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/raptor/</loc>
