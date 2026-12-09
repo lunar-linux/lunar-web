@@ -17,7 +17,7 @@
 - [Installation](https://demo.lunar-linux.org/docs/installation/): Installing Lunar Linux on your system
   - [System Requirements](https://demo.lunar-linux.org/docs/installation/requirements/): Hardware and software requirements for installing Lunar Linux
   - [Installation Guide](https://demo.lunar-linux.org/docs/installation/installation-guide/): Step-by-step guide to installing Lunar Linux from the daily ISO
-  - [Desktop Environments](https://demo.lunar-linux.org/docs/installation/desktop-environments/): Installing and configuring desktop environments and window managers on Lunar Linux
+  - [Setting up a desktop](https://demo.lunar-linux.org/docs/installation/desktop-environments/): Build a graphical desktop on Lunar Linux: the X server and video drivers, KDE Plasma, Xfce, i3 and dwm, sway on Wayland, a login screen, fonts, sound and everyday programs
   - [Advanced Installation Methods](https://demo.lunar-linux.org/docs/installation/advanced/): Alternative and advanced installation techniques for Lunar Linux
     - [Installing Without a CD Drive](https://demo.lunar-linux.org/docs/installation/advanced/no-cd-installation/): Alternative methods for installing Lunar Linux without using a CD-ROM drive
     - [Installing Without Network Access](https://demo.lunar-linux.org/docs/installation/advanced/no-network-installation/): How to install and update Lunar Linux without a fast or available network connection
