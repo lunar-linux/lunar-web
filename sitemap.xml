@@ -111,6 +111,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/docs/system-administration/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/news/2005-03-07-first-real-news-item/</loc>
@@ -1144,7 +1145,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/atuin/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/aubio/</loc>
@@ -3904,7 +3905,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/freetds/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/freetype2/</loc>
@@ -4724,7 +4725,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/go/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/go-bootstrap/</loc>
@@ -5872,7 +5873,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/jenkins/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/jfsutils/</loc>
@@ -5964,7 +5965,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/jxrlib/</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/k3b/</loc>
@@ -9112,7 +9113,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/lunar/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/lunar-artwork/</loc>
@@ -9624,7 +9625,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mkvtoolnix/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/mlt-7/</loc>
@@ -13424,7 +13425,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/re2/</loc>
-    <lastmod>2025-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/re2c/</loc>
@@ -15112,7 +15113,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/tmux/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/tmux-continuum/</loc>
@@ -17016,7 +17017,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xterm/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xtrans/</loc>

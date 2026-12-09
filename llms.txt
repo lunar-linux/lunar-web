@@ -30,7 +30,7 @@
 - [Package Management](https://demo.lunar-linux.org/docs/package-management/): Managing packages with Lunar's source-based package management system
   - [Lin Basics](https://demo.lunar-linux.org/docs/package-management/lin-basics/): The everyday commands for installing, finding, updating and removing software on Lunar
   - [Moonbase](https://demo.lunar-linux.org/docs/package-management/moonbase/): Understanding Lunar Linux's package repository structure and organization
-- [System Administration](https://demo.lunar-linux.org/docs/system-administration/): Administering your Lunar Linux system
+- [System Administration](https://demo.lunar-linux.org/docs/system-administration/): Running a Lunar system day to day: services, users, network, time zone, kernel updates, Lunar's settings, logs and cleanup
 - [Contributing to Documentation](https://demo.lunar-linux.org/docs/contributing/): Guidelines for contributing to Lunar Linux documentation
 
 ## More
