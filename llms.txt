@@ -19,11 +19,11 @@
   - [Installation Guide](https://demo.lunar-linux.org/docs/installation/installation-guide/): Step-by-step guide to installing Lunar Linux from the daily ISO
   - [Setting up a desktop](https://demo.lunar-linux.org/docs/installation/desktop-environments/): Build a graphical desktop on Lunar Linux: the X server and video drivers, KDE Plasma, Xfce, i3 and dwm, sway on Wayland, a login screen, fonts, sound and everyday programs
   - [Configuring X](https://demo.lunar-linux.org/docs/installation/xorg-setup/): Configure the X server on Lunar Linux: xorg.conf.d snippets, keyboard layouts, touchpad and mouse settings, monitors with xrandr, the proprietary NVIDIA driver, and reading the X log when something breaks
-  - [Advanced Installation Methods](https://demo.lunar-linux.org/docs/installation/advanced/): Alternative and advanced installation techniques for Lunar Linux
-    - [Installing Without a CD Drive](https://demo.lunar-linux.org/docs/installation/advanced/no-cd-installation/): Alternative methods for installing Lunar Linux without using a CD-ROM drive
-    - [Installing Without Network Access](https://demo.lunar-linux.org/docs/installation/advanced/no-network-installation/): How to install and update Lunar Linux without a fast or available network connection
-    - [Software RAID Installation](https://demo.lunar-linux.org/docs/installation/advanced/software-raid/): Installing Lunar Linux on software RAID for improved performance and redundancy
-    - [Kernel Command Line Parameters](https://demo.lunar-linux.org/docs/installation/advanced/kernel-parameters/): Configuring device node handling via bootloader kernel parameters
+  - [Advanced Installation](https://demo.lunar-linux.org/docs/installation/advanced/): Writing the ISO to USB, installing offline, software RAID and boot parameters
+    - [Writing the ISO to USB](https://demo.lunar-linux.org/docs/installation/advanced/no-cd-installation/): Download the daily ISO, check it, and write it to a USB stick from Linux, macOS or Windows
+    - [Installing Without Network Access](https://demo.lunar-linux.org/docs/installation/advanced/no-network-installation/): Install Lunar on a computer with no network, then bring the moonbase and sources over on a USB stick
+    - [Installing on Software RAID](https://demo.lunar-linux.org/docs/installation/advanced/software-raid/): Put / on a Linux software RAID array with the installer's W step, and look after the array afterwards
+    - [Boot Parameters](https://demo.lunar-linux.org/docs/installation/advanced/kernel-parameters/): Pass parameters to the kernel and the initramfs with GRUB or systemd-boot, once or for good
   - [Archived Installation Guides](https://demo.lunar-linux.org/docs/installation/archive/): Historical installation documentation for older Lunar Linux versions
     - [Lunar Linux Installation Guide (Version 1.5.0)](https://demo.lunar-linux.org/docs/installation/archive/installation-1.5.0/): Historical installation guide for Lunar Linux 1.5.0 ISO (Archived)
     - [Lunar Linux Installation Guide (Version 1.6.5)](https://demo.lunar-linux.org/docs/installation/archive/installation-1.6.5/): Historical installation guide for the Lunar Linux 1.6.5 ISO (Archived)
