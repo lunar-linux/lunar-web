@@ -17,7 +17,8 @@
 - [Installation](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/): Installing Lunar Linux on your system
   - [System Requirements](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/requirements/): Hardware and software requirements for installing Lunar Linux
   - [Installation Guide](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/installation-guide/): Step-by-step guide to installing Lunar Linux from the daily ISO
-  - [Desktop Environments](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/desktop-environments/): Installing and configuring desktop environments and window managers on Lunar Linux
+  - [Setting up a desktop](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/desktop-environments/): Build a graphical desktop on Lunar Linux: the X server and video drivers, KDE Plasma, Xfce, i3 and dwm, sway on Wayland, a login screen, fonts, sound and everyday programs
+  - [Configuring X](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/xorg-setup/): Configure the X server on Lunar Linux: xorg.conf.d snippets, keyboard layouts, touchpad and mouse settings, monitors with xrandr, the proprietary NVIDIA driver, and reading the X log when something breaks
   - [Advanced Installation](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/): Writing the ISO to USB, installing offline, software RAID and boot parameters
     - [Writing the ISO to USB](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/no-cd-installation/): Download the daily ISO, check it, and write it to a USB stick from Linux, macOS or Windows
     - [Installing Without Network Access](https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/no-network-installation/): Install Lunar on a computer with no network, then bring the moonbase and sources over on a USB stick
@@ -30,8 +31,8 @@
 - [Package Management](https://demo.lunar-linux.org/pr-preview/pr-60/docs/package-management/): Managing packages with Lunar's source-based package management system
   - [Lin Basics](https://demo.lunar-linux.org/pr-preview/pr-60/docs/package-management/lin-basics/): The everyday commands for installing, finding, updating and removing software on Lunar
   - [Moonbase](https://demo.lunar-linux.org/pr-preview/pr-60/docs/package-management/moonbase/): Understanding Lunar Linux's package repository structure and organization
-- [System Administration](https://demo.lunar-linux.org/pr-preview/pr-60/docs/system-administration/): Administering your Lunar Linux system
-- [Contributing to Documentation](https://demo.lunar-linux.org/pr-preview/pr-60/docs/contributing/): Guidelines for contributing to Lunar Linux documentation
+- [System Administration](https://demo.lunar-linux.org/pr-preview/pr-60/docs/system-administration/): Running a Lunar system day to day: services, users, network, time zone, kernel updates, Lunar's settings, logs and cleanup
+- [Contributing to Lunar](https://demo.lunar-linux.org/pr-preview/pr-60/docs/contributing/): Where to report bugs and send changes: modules, Lunar's own tools, the installer, and this website and its documentation
 
 ## More
 

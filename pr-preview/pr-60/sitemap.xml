@@ -23,6 +23,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/contributing/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/development/</loc>
@@ -62,7 +63,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/kernel-parameters/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/no-cd-installation/</loc>
@@ -74,7 +75,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/advanced/software-raid/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/archive/</loc>
@@ -90,7 +91,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/desktop-environments/</loc>
-    <lastmod>2025-11-02</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/</loc>
@@ -104,6 +105,10 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/installation/xorg-setup/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/package-management/</loc>
   </url>
   <url>
@@ -112,10 +117,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/package-management/moonbase/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/docs/system-administration/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/news/2005-03-07-first-real-news-item/</loc>
