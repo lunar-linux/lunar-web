@@ -833,7 +833,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ansible/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ansible-bundler/</loc>
@@ -841,7 +841,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ansible-core/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ansible-lint/</loc>
@@ -1149,7 +1149,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/atuin/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/aubio/</loc>
@@ -1209,7 +1209,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/aurorae/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/autoconf/</loc>
@@ -1265,7 +1265,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/avogadro/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/avogadro-molecules/</loc>
@@ -1273,7 +1273,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/avogadrolibs/</loc>
-    <lastmod>2026-05-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/awesome/</loc>
@@ -1313,7 +1313,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bash-completion/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bash-doc/</loc>
@@ -1345,7 +1345,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bat/</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bats/</loc>
@@ -1377,7 +1377,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bctoolbox/</loc>
-    <lastmod>2026-05-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bcunit/</loc>
@@ -1401,7 +1401,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/BerkeleyDB/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/betterlockscreen/</loc>
@@ -1417,15 +1417,15 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bind/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bind-utils/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/binutils/</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/birdtray/</loc>
@@ -1489,7 +1489,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bluedevil/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bluefish/</loc>
@@ -1581,19 +1581,19 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/brave-bin/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/breeze/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/breeze-grub/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/breeze-gtk/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/breeze-icons/</loc>
@@ -1681,7 +1681,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/bzrtp/</loc>
-    <lastmod>2026-02-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/c-ares/</loc>
@@ -1729,7 +1729,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/calibre/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/camlp-streams/</loc>
@@ -1813,7 +1813,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ccache/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/CCfits/</loc>
@@ -1961,7 +1961,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/chromium-arch/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/chrono/</loc>
@@ -1985,11 +1985,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/clamav/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/clang/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/clasp/</loc>
@@ -2053,7 +2053,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/clojure/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/clojurescript/</loc>
@@ -2133,7 +2133,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/colord/</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/colord-gtk/</loc>
@@ -2153,7 +2153,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/compiler-rt/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Compress-Bzip2/</loc>
@@ -2177,7 +2177,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/conky/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/conky-manager/</loc>
@@ -2213,7 +2213,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/containerd/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Convert-BinHex/</loc>
@@ -2337,7 +2337,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/cri-o/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/criterion/</loc>
@@ -2509,7 +2509,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Date-Manip/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/datefudge/</loc>
@@ -2533,7 +2533,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/DateTime-Locale/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/DateTime-TimeZone/</loc>
@@ -2633,7 +2633,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dev86/</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Devel-CheckLib/</loc>
@@ -2657,7 +2657,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dhcpcd/</loc>
-    <lastmod>2026-09-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/di/</loc>
@@ -2697,7 +2697,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/digikam/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dillo/</loc>
@@ -2729,7 +2729,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/discount/</loc>
-    <lastmod>2025-11-10</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dist_detect/</loc>
@@ -2765,7 +2765,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dmraid/</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dnsmasq/</loc>
@@ -2825,7 +2825,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/docutils/</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dolphin/</loc>
@@ -2837,7 +2837,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dosbox-x/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dosemu/</loc>
@@ -2865,7 +2865,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/doxygen/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dpkg/</loc>
@@ -2909,7 +2909,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/dukpy/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/duktape/</loc>
@@ -3009,7 +3009,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ed/</loc>
-    <lastmod>2026-06-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/editorconfig-core-c/</loc>
@@ -3018,6 +3018,10 @@
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/editres/</loc>
     <lastmod>2026-04-26</lastmod>
+  </url>
+  <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/edk2-ovmf/</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/efibootmgr/</loc>
@@ -3129,7 +3133,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/engrampa/</loc>
-    <lastmod>2024-08-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/enigma/</loc>
@@ -3173,7 +3177,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/erlang/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/esmtp/</loc>
@@ -3253,7 +3257,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/exim/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/exiv2/</loc>
@@ -3277,7 +3281,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/extlib/</loc>
-    <lastmod>2023-12-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/extra-cmake-modules/</loc>
@@ -3292,8 +3296,16 @@
     <lastmod>2020-12-13</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ExtUtils-Config/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ExtUtils-Depends/</loc>
     <lastmod>2025-09-28</lastmod>
+  </url>
+  <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ExtUtils-Helpers/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ExtUtils-PkgConfig/</loc>
@@ -3529,7 +3541,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/findutils/</loc>
-    <lastmod>2024-07-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/fio/</loc>
@@ -3537,11 +3549,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/firefox/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/firefox-bin/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/firejail/</loc>
@@ -3593,7 +3605,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/flex/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/flexbackup/</loc>
@@ -3813,7 +3825,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/foremost/</loc>
-    <lastmod>2020-08-06</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/fortune/</loc>
@@ -3897,7 +3909,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/freetds/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/freetype2/</loc>
@@ -4053,7 +4065,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gcc/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gcc3/</loc>
@@ -4201,7 +4213,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gh/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ghc/</loc>
@@ -4313,7 +4325,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/glibc/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/glibmm/</loc>
@@ -4713,15 +4725,15 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gnutls/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/go/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/go-bootstrap/</loc>
-    <lastmod>2026-02-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/go-md2man/</loc>
@@ -4849,7 +4861,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gradle/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/grafana/</loc>
@@ -4881,7 +4893,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/GraphicsMagick/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/graphite/</loc>
@@ -4889,7 +4901,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/graphviz/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/grep/</loc>
@@ -4941,7 +4953,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gsl/</loc>
-    <lastmod>2024-05-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gsoap/</loc>
@@ -4993,7 +5005,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gtk/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gtk-chtheme/</loc>
@@ -5001,7 +5013,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gtk-doc/</loc>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gtk-engines2/</loc>
@@ -5137,15 +5149,15 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/guile/</loc>
-    <lastmod>2025-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/guile-1/</loc>
-    <lastmod>2022-11-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/guile-2/</loc>
-    <lastmod>2023-01-11</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/gumbo-parser/</loc>
@@ -5293,7 +5305,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hostapd/</loc>
-    <lastmod>2024-07-31</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hostname/</loc>
@@ -5301,7 +5313,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hplip/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hspell/</loc>
@@ -5309,7 +5321,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/HTML-Form/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/HTML-Parser/</loc>
@@ -5345,11 +5357,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/HTTP-Daemon/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/HTTP-Date/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/HTTP-Message/</loc>
@@ -5389,7 +5401,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hwdata/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/hwloc/</loc>
@@ -5457,7 +5469,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/iana-etc/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ibackup/</loc>
@@ -5465,7 +5477,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ibus/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/icc_examin/</loc>
@@ -5549,7 +5561,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Image-ExifTool/</loc>
-    <lastmod>2026-06-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Image-Size/</loc>
@@ -5557,7 +5569,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ImageMagick/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/imagesize/</loc>
@@ -5569,7 +5581,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/imath/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/imlib2/</loc>
@@ -5633,7 +5645,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/installwatch/</loc>
-    <lastmod>2024-08-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/intel-tbb/</loc>
@@ -5685,7 +5697,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/IO-Socket-IP/</loc>
-    <lastmod>2024-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/IO-Socket-SSL/</loc>
@@ -5701,7 +5713,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/IO-Tty/</loc>
-    <lastmod>2025-09-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/IO-Zlib/</loc>
@@ -5852,12 +5864,20 @@
     <lastmod>2016-04-30</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jdk21-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jdk25-openjdk/</loc>
+    <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jemalloc/</loc>
     <lastmod>2026-09-27</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jenkins/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jfsutils/</loc>
@@ -5949,7 +5969,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/jxrlib/</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/k3b/</loc>
@@ -5965,7 +5985,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kactivitymanagerd/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kaddressbook/</loc>
@@ -6117,11 +6137,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kde-applications/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kde-cli-tools/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kde-dev-scripts/</loc>
@@ -6133,7 +6153,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kde-gtk-config/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kdebugsettings/</loc>
@@ -6149,7 +6169,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kdecoration/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kded/</loc>
@@ -6185,7 +6205,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kdeplasma-addons/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kdesdk-kio/</loc>
@@ -6325,7 +6345,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kglobalacceld/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kgpg/</loc>
@@ -6389,7 +6409,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kinfocenter/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kio/</loc>
@@ -6425,7 +6445,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kirigami-addons/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kirigami-app-components/</loc>
@@ -6497,7 +6517,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kmenuedit/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kmime/</loc>
@@ -6509,7 +6529,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kmod/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kmousetool/</loc>
@@ -6537,7 +6557,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/knighttime/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/knotifications/</loc>
@@ -6613,7 +6633,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kpipewire/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kpkpass/</loc>
@@ -6661,7 +6681,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/krdp/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/krfb/</loc>
@@ -6685,11 +6705,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kscreen/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kscreenlocker/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kseexpr/</loc>
@@ -6705,7 +6725,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ksshaskpass/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kst/</loc>
@@ -6713,7 +6733,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kstars/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kstatusnotifieritem/</loc>
@@ -6729,7 +6749,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ksystemstats/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ktextaddons/</loc>
@@ -6769,7 +6789,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kup/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kuserfeedback/</loc>
@@ -6785,7 +6805,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwallet-pam/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwalletmanager/</loc>
@@ -6797,11 +6817,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwayland/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwayland-integration/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwidgetsaddons/</loc>
@@ -6809,7 +6829,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwin/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwindowsystem/</loc>
@@ -6817,7 +6837,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kwrited/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/kxmlgui/</loc>
@@ -6889,7 +6909,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/layer-shell-qt/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lcdf-typetools/</loc>
@@ -7045,7 +7065,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libblockdev/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libbluray/</loc>
@@ -7101,11 +7121,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libcap-ng/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libcbor/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libccd/</loc>
@@ -7165,7 +7185,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libcupsfilters/</loc>
-    <lastmod>2025-03-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libcurl-compat/</loc>
@@ -7229,7 +7249,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdeflate/</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdiscid/</loc>
@@ -7245,7 +7265,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdmtx/</loc>
-    <lastmod>2022-12-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdmx/</loc>
@@ -7253,7 +7273,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdnet/</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdrm/</loc>
@@ -7285,7 +7305,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdwarf/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libdynamite/</loc>
@@ -7561,7 +7581,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libgtop/</loc>
-    <lastmod>2024-02-17</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libgudev/</loc>
@@ -7589,7 +7609,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libical/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libICE/</loc>
@@ -7645,7 +7665,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libindi/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libinput/</loc>
@@ -7741,7 +7761,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libkscreen/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libksieve/</loc>
@@ -7749,7 +7769,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libksysguard/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libktorrent/</loc>
@@ -7965,7 +7985,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libnotify/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libnova/</loc>
@@ -8049,7 +8069,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libosinfo/</loc>
-    <lastmod>2025-06-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libostree/</loc>
@@ -8101,7 +8121,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libphonenumber/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libpipeline/</loc>
@@ -8113,7 +8133,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libplasma/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libplist/</loc>
@@ -8333,7 +8353,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libsrtp/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libssh/</loc>
@@ -8353,7 +8373,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libtasn1/</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libtatsu/</loc>
@@ -8457,7 +8477,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libusbmuxd/</loc>
-    <lastmod>2020-06-20</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libutempter/</loc>
@@ -8473,7 +8493,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libuvc/</loc>
-    <lastmod>2023-08-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libva/</loc>
@@ -8493,7 +8513,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libvirt/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libvirt-glib/</loc>
@@ -8501,7 +8521,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libvirt-python/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libvirt-python2/</loc>
@@ -8533,7 +8553,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libwacom/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libwebp/</loc>
@@ -8549,7 +8569,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libwnck3/</loc>
-    <lastmod>2025-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libwpd/</loc>
@@ -8665,7 +8685,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libxkbcommon/</loc>
-    <lastmod>2026-06-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/libxkbfile/</loc>
@@ -8825,7 +8845,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lightdm/</loc>
-    <lastmod>2022-09-21</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lightdm-gtk-greeter/</loc>
@@ -8877,7 +8897,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/linux/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/linux-atm/</loc>
@@ -8897,11 +8917,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/linux-lts/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Linux-PAM/</loc>
-    <lastmod>2024-08-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/linuxdoc-tools/</loc>
@@ -8937,11 +8957,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lld/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lldb/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/llhttp/</loc>
@@ -8949,11 +8969,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/llvm/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lm_sensors/</loc>
-    <lastmod>2024-11-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lmdb/</loc>
@@ -8985,7 +9005,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Log-Log4perl/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/log4cplus/</loc>
@@ -9021,7 +9041,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lrzip/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lrzsz/</loc>
@@ -9097,7 +9117,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lunar/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lunar-artwork/</loc>
@@ -9105,7 +9125,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lunar-cloud-init/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lunar-init/</loc>
@@ -9133,7 +9153,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lvm2/</loc>
-    <lastmod>2026-06-13</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/LWP-MediaTypes/</loc>
@@ -9185,7 +9205,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lxpanel/</loc>
-    <lastmod>2025-07-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/lxqt-build-tools/</loc>
@@ -9329,7 +9349,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/man/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/man-pages/</loc>
@@ -9465,7 +9485,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mercurial/</loc>
-    <lastmod>2026-09-13</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mergeant/</loc>
@@ -9525,7 +9545,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/milou/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mimalloc/</loc>
@@ -9537,11 +9557,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/MIME-Lite/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/MIME-tools/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/MIME-Types/</loc>
@@ -9609,7 +9629,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mkvtoolnix/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mlt-7/</loc>
@@ -9621,7 +9641,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mmtf-cpp/</loc>
-    <lastmod>2023-08-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mobile-broadband-provider-info/</loc>
@@ -9637,7 +9657,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mod_perl/</loc>
-    <lastmod>2024-08-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mod_ruby/</loc>
@@ -9785,7 +9805,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mpd/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mpdecimal/</loc>
@@ -9805,7 +9825,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mpg123/</loc>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mpir/</loc>
@@ -9841,7 +9861,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/msgpack-c/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/msgpack-cxx/</loc>
@@ -9865,7 +9885,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mspdebug/</loc>
-    <lastmod>2023-08-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/mtdev/</loc>
@@ -10097,7 +10117,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Net-Server/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/net-snmp/</loc>
@@ -10109,7 +10129,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Net-SSLeay/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/net-tools/</loc>
@@ -10297,7 +10317,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/noto-fonts/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/npm/</loc>
@@ -10317,7 +10337,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/nss/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/nss-mdns/</loc>
@@ -10329,7 +10349,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ntfs-3g/</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ntk/</loc>
@@ -10365,7 +10385,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/NVIDIA/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/NVIDIA-390xx/</loc>
@@ -10373,7 +10393,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/nvme-cli/</loc>
-    <lastmod>2025-12-12</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/oath-toolkit/</loc>
@@ -10513,7 +10533,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ocaml-thread-table/</loc>
-    <lastmod>2023-07-31</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ocaml-topkg/</loc>
@@ -10525,7 +10545,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ocean-sound-theme/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ocl-icd/</loc>
@@ -10597,7 +10617,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/opam/</loc>
-    <lastmod>2024-11-15</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/open-iscsi/</loc>
@@ -10617,7 +10637,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/openal/</loc>
-    <lastmod>2026-07-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/openbabel/</loc>
@@ -10717,7 +10737,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/openmp/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/openmpi/</loc>
@@ -10757,7 +10777,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/opentimelineio/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/opentmpfiles/</loc>
@@ -10769,7 +10789,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/openvpn/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/opera/</loc>
@@ -10809,7 +10829,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ortp/</loc>
-    <lastmod>2026-01-10</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/os-prober/</loc>
@@ -10821,11 +10841,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/osinfo-db/</loc>
-    <lastmod>2025-12-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/osinfo-db-tools/</loc>
-    <lastmod>2024-11-03</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ounit/</loc>
@@ -10845,7 +10865,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/oxygen/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/oxygen-fonts/</loc>
@@ -10857,7 +10877,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/oxygen-sounds/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/oyranos/</loc>
@@ -10909,7 +10929,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/pango/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Pango-Perl/</loc>
@@ -10985,7 +11005,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/partclone/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/parted/</loc>
@@ -11169,7 +11189,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/php/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/phpMyAdmin/</loc>
@@ -11249,47 +11269,47 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-activities/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-activities-stats/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-browser-integration/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-desktop/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-disks/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-firewall/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-integration/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-login-manager/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-nm/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-pa/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-remotecontrollers/</loc>
@@ -11297,19 +11317,19 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-sdk/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-systemmonitor/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-thunderbolt/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-vault/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-wayland-protocols/</loc>
@@ -11317,15 +11337,15 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-workspace/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma-workspace-wallpapers/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/plasma5support/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/PlayOnLinux/</loc>
@@ -11389,7 +11409,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/polkit-kde-agent-1/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/polkit-qt-1/</loc>
@@ -11409,7 +11429,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/poppler/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/poppler-data/</loc>
@@ -11441,7 +11461,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/postgresql/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/potrace/</loc>
@@ -11457,7 +11477,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/powerdevil/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/powerline-fonts/</loc>
@@ -11509,7 +11529,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/print-manager/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/printproto/</loc>
@@ -11553,7 +11573,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/protobuf/</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/protobuf-c/</loc>
@@ -11773,7 +11793,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-build/</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-cached-property/</loc>
@@ -11969,7 +11989,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-idna/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-ifaddr/</loc>
@@ -11989,7 +12009,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-installer/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-isodate/</loc>
@@ -12017,7 +12037,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-jsonschema-specifications/</loc>
-    <lastmod>2025-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-kitchen/</loc>
@@ -12049,7 +12069,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-m2crypto/</loc>
-    <lastmod>2025-08-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-mako/</loc>
@@ -12057,7 +12077,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-markdown/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-markupsafe/</loc>
@@ -12193,7 +12213,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-prompt_toolkit/</loc>
-    <lastmod>2025-11-09</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-psautohint/</loc>
@@ -12257,7 +12277,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pychromecast/</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pycparser/</loc>
@@ -12289,7 +12309,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pygit2/</loc>
-    <lastmod>2026-03-29</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pygments/</loc>
@@ -12325,7 +12345,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pyopenssl/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-pyparsing/</loc>
@@ -12405,7 +12425,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-regex/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-reportlab/</loc>
@@ -12521,7 +12541,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-tomli/</loc>
-    <lastmod>2026-08-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-traitlets/</loc>
@@ -12633,7 +12653,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python-zstandard/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/python2/</loc>
@@ -12993,7 +13013,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qemu/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qemu-guest-agent/</loc>
@@ -13025,11 +13045,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qpdf/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qqc2-breeze-style/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qqc2-desktop-style/</loc>
@@ -13037,7 +13057,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qrencode/</loc>
-    <lastmod>2025-04-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/qrupdate/</loc>
@@ -13345,7 +13365,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/rapidjson/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/raptor/</loc>
@@ -13409,7 +13429,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/re2/</loc>
-    <lastmod>2025-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/re2c/</loc>
@@ -13421,7 +13441,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/readline/</loc>
-    <lastmod>2025-12-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/readstat/</loc>
@@ -13433,7 +13453,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/rebar3/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/recode/</loc>
@@ -13589,7 +13609,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/rpmunpack/</loc>
-    <lastmod>2013-07-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/rrdtool/</loc>
@@ -13681,7 +13701,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/samba/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/samurai/</loc>
@@ -13736,12 +13756,16 @@
     <lastmod>2022-03-28</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/scowl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/scramble/</loc>
     <lastmod>2011-03-22</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/screen/</loc>
-    <lastmod>2026-07-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/screen-message/</loc>
@@ -13773,7 +13797,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/sddm-kcm/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/SDL/</loc>
@@ -13781,7 +13805,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/SDL_gfx/</loc>
-    <lastmod>2023-12-18</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/SDL_image/</loc>
@@ -13837,7 +13861,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/SDL3/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/SDL3_image/</loc>
@@ -14065,7 +14089,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/slirp4netns/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/slock/</loc>
@@ -14189,7 +14213,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/sox/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/soxr/</loc>
@@ -14225,7 +14249,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/spectacle/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/spectrwm/</loc>
@@ -14309,7 +14333,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/spice-protocol/</loc>
-    <lastmod>2025-05-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Spiffy/</loc>
@@ -14345,7 +14369,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/spring/</loc>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/springlobby/</loc>
@@ -14357,7 +14381,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/sqlite/</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/squashfs/</loc>
@@ -14409,11 +14433,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/starship/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/startup-notification/</loc>
-    <lastmod>2020-11-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/startw/</loc>
@@ -14465,7 +14489,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/stress-ng/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/strongswan/</loc>
@@ -14581,7 +14605,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/swi-prolog/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/swig/</loc>
@@ -14633,7 +14657,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/syslinux/</loc>
-    <lastmod>2024-08-25</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/syslog-ng/</loc>
@@ -14665,7 +14689,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/systemsettings/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/t1lib/</loc>
@@ -14705,7 +14729,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tailscale/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/talloc/</loc>
@@ -14877,7 +14901,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Test-Fatal/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/Test-File/</loc>
@@ -15064,6 +15088,10 @@
     <lastmod>2026-05-22</lastmod>
   </url>
   <url>
+    <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tio/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tk/</loc>
     <lastmod>2026-10-12</lastmod>
   </url>
@@ -15077,7 +15105,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tlpui/</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tls/</loc>
@@ -15089,7 +15117,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tmux/</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/tmux-continuum/</loc>
@@ -15361,7 +15389,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/union/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/unison/</loc>
@@ -15529,7 +15557,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/vid.stab/</loc>
-    <lastmod>2025-10-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/vifm/</loc>
@@ -15569,11 +15597,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/virt-manager/</loc>
-    <lastmod>2023-03-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/virt-viewer/</loc>
-    <lastmod>2023-03-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/VirtualBox/</loc>
@@ -15729,7 +15757,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wcslib/</loc>
-    <lastmod>2026-09-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wdfs/</loc>
@@ -15789,7 +15817,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wildmidi/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wine/</loc>
@@ -15801,7 +15829,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wipe/</loc>
-    <lastmod>2023-11-18</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wireguard-tools/</loc>
@@ -15821,7 +15849,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wireshark/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wl-clipboard/</loc>
@@ -15853,7 +15881,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wpa_supplicant/</loc>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/wpebackend-fdo/</loc>
@@ -15945,7 +15973,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xapian-core/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xar/</loc>
@@ -16085,7 +16113,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xdg-desktop-portal-kde/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xdg-user-dirs/</loc>
@@ -16561,7 +16589,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xfce4-screenshooter/</loc>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xfce4-sensors-plugin/</loc>
@@ -16801,7 +16829,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-Parser/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-RAI/</loc>
@@ -16821,7 +16849,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-SAX-Expat/</loc>
-    <lastmod>2024-12-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-Simple/</loc>
@@ -16829,7 +16857,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-Twig/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-Writer/</loc>
@@ -16837,7 +16865,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/XML-XPath/</loc>
-    <lastmod>2025-09-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xmlrpc-c/</loc>
@@ -16993,7 +17021,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xterm/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xtrans/</loc>
@@ -17005,7 +17033,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xurls/</loc>
-    <lastmod>2025-01-02</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xvidcap/</loc>
@@ -17049,7 +17077,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/xz/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/yadm/</loc>
@@ -17097,7 +17125,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/yawl/</loc>
-    <lastmod>2012-04-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/yaz/</loc>
@@ -17133,7 +17161,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/yt-dlp/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/ytmusicapi/</loc>
@@ -17165,11 +17193,11 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/zfs/</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/zfs-utils/</loc>
-    <lastmod>2026-06-14</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/zig/</loc>
@@ -17249,7 +17277,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/zxing-cpp/</loc>
-    <lastmod>2025-06-12</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/pr-preview/pr-60/modules/zynaddsubfx/</loc>
