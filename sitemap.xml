@@ -1937,10 +1937,6 @@
     <lastmod>2021-02-08</lastmod>
   </url>
   <url>
-    <loc>https://demo.lunar-linux.org/modules/chkconfig/</loc>
-    <lastmod>2018-12-16</lastmod>
-  </url>
-  <url>
     <loc>https://demo.lunar-linux.org/modules/chmlib/</loc>
     <lastmod>2024-09-20</lastmod>
   </url>
@@ -4026,7 +4022,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/game-music-emu/</loc>
-    <lastmod>2025-10-18</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/gamin/</loc>
@@ -4986,7 +4982,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/gst-plugins-bad/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/gst-plugins-base/</loc>
@@ -9137,10 +9133,6 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://demo.lunar-linux.org/modules/lunar-init/</loc>
-    <lastmod>2019-08-15</lastmod>
-  </url>
-  <url>
     <loc>https://demo.lunar-linux.org/modules/lunar-tools/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
@@ -10142,7 +10134,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/net-tools/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/Net-UPnP/</loc>
@@ -11934,7 +11926,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-flit-core/</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-flit-scm/</loc>
@@ -12018,7 +12010,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-installer/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-isodate/</loc>
@@ -12142,7 +12134,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-packaging/</loc>
-    <lastmod>2026-09-23</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-paramiko/</loc>
@@ -12370,7 +12362,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-pyproject-hooks/</loc>
-    <lastmod>2025-08-29</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/python-pyqt6-sip/</loc>
@@ -16734,7 +16726,7 @@
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xinetd/</loc>
-    <lastmod>2022-08-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://demo.lunar-linux.org/modules/xinit/</loc>
