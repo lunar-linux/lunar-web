@@ -38,7 +38,7 @@ RUN --mount=type=secret,id=github_token,env=GITHUB_TOKEN \
  && yarn check-links
 
 # --- Serve -------------------------------------------------------------------
-FROM nginx:1.30-alpine
+FROM nginx:1.31-alpine
 
 ARG NUXT_APP_BASE_URL=/
 # Substituted into the nginx config template at container start.
