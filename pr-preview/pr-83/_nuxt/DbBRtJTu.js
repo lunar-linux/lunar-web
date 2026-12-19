@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{K as e,U as t,Y as n,dt as r,n as i,st as a}from"#entry";import{n as o,t as s}from"./SiR43itV.js";var c={},l={class:`flex min-h-screen flex-col`},u={id:`main`,tabindex:`-1`,class:`flex-1 pt-24 outline-none`};function d(i,c){return a(),e(`div`,l,[c[0]||=t(`a`,{href:`#main`,class:`sr-only rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[70]`},` Skip to content `,-1),n(o),t(`main`,u,[r(i.$slots,`default`)]),n(s)])}var f=i(c,[[`render`,d]]);export{f as default};

@@ -1,0 +1,1 @@
+import{K as e,dt as t,n,st as r}from"#entry";var i={};function a(n,i){return r(),e(`ol`,null,[t(n.$slots,`default`)])}var o=Object.assign(n(i,[[`render`,a]]),{__name:`ProseOl`});export{o as default};
