@@ -102,7 +102,7 @@ const footerLinks: FooterCategory[] = [
       { text: 'About', href: '/about' },
       { text: 'History', href: '/history' },
       { text: 'Quality', href: '/quality' },
-      { text: 'Roadmap', href: 'https://github.com/lunar-linux/lunar-web/issues/27', external: true },
+      { text: 'Roadmap', href: '/roadmap' },
       { text: 'Team', href: '#', external: true }
     ]
   },

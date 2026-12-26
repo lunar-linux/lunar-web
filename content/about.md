@@ -108,6 +108,7 @@ If that sounds like you, welcome aboard. If you'd rather never meet a compiler, 
 - [Lin basics](/docs/package-management/lin-basics): the four commands you'll use every day
 - [Setting up a desktop](/docs/installation/desktop-environments): there's no default desktop; you start at a text console and build the one you want
 - [History](/history): how Lunar got here, one moon phase at a time
+- [Roadmap](/roadmap): what's coming in the next releases
 - [#lunar on Libera.Chat](https://web.libera.chat/#lunar): ask the crew anything
 
 ## Signing off
