@@ -5,9 +5,10 @@ type SitemapEntry = { path: string, lastmod?: string | Date }
 
 export default defineEventHandler(async (event) => {
   const { siteUrl } = useRuntimeConfig(event).public
-  const [docs, news, moonbase] = await Promise.all([
+  const [docs, news, roadmap, moonbase] = await Promise.all([
     queryCollection(event, 'docs').select('path', 'lastUpdated').all(),
     queryCollection(event, 'news').select('path', 'date').all(),
+    queryCollection(event, 'roadmap').select('path', 'lastUpdated').first(),
     loadMoonbaseIndex()
   ])
 
@@ -18,6 +19,7 @@ export default defineEventHandler(async (event) => {
     { path: '/history' },
     { path: '/about' },
     { path: '/quality' },
+    { path: '/roadmap', lastmod: roadmap?.lastUpdated },
     ...docs.map(doc => ({ path: doc.path, lastmod: doc.lastUpdated })),
     ...news.map(article => ({ path: article.path, lastmod: article.date })),
     { path: '/modules' },

@@ -1,5 +1,5 @@
 <!--
-  Layout for the long-read project pages rendered from one markdown file (/history, /about):
+  Layout for the long-read project pages rendered from one markdown file (/history, /about, /roadmap):
   breadcrumb, headline, then the content. The first paragraph reads as a lede and the last section
   (Sources, Signing off) closes the page quietly. Their MDC components live in components/content.
 -->
@@ -14,6 +14,12 @@
         </h1>
         <p class="mt-5 text-lg text-pretty text-gray-400">
           {{ page.description }}
+        </p>
+        <p
+          v-if="page.lastUpdated"
+          class="mt-3 text-sm text-gray-450"
+        >
+          Last updated: {{ formatDate(page.lastUpdated) }}
         </p>
       </header>
 
@@ -40,8 +46,8 @@
 import type { PageCollectionItemBase } from '@nuxt/content'
 
 defineProps<{
-  page: PageCollectionItemBase & { headline: string }
-  /** The breadcrumb label for this page: "History", "About". */
+  page: PageCollectionItemBase & { headline: string, lastUpdated?: string | Date }
+  /** The breadcrumb label for this page: "History", "About", "Roadmap". */
   crumb: string
 }>()
 </script>

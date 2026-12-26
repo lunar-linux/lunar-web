@@ -63,6 +63,16 @@ export default defineContentConfig({
       schema: z.object({
         headline: z.string()
       })
+    }),
+    // A single page (/roadmap), linked from the footer. Its features are lists in the markdown,
+    // each with a status that `::roadmap-items` draws as a moon.
+    roadmap: defineCollection({
+      type: 'page',
+      source: 'roadmap.md',
+      schema: z.object({
+        headline: z.string(),
+        lastUpdated: z.date()
+      })
     })
   }
 })
