@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=e=>e?new Date(e).toLocaleDateString(`en-US`,{year:`numeric`,month:`long`,day:`numeric`,timeZone:`UTC`}):``,t=t=>{if(!t)return``;let n=new Date(t).toISOString().slice(11,16);return`${e(t)}, ${n} UTC`};export{t as n,e as t};
