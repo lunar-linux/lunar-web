@@ -1,1 +1,0 @@
-import{K as e,dt as t,n,st as r}from"#entry";var i=Object.assign(n({},[[`render`,function(n,i){return r(),e(`th`,null,[t(n.$slots,`default`)])}]]),{__name:`ProseTh`});export{i as default};
