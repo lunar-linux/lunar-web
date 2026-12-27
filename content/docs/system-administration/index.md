@@ -39,17 +39,25 @@ you set with `systemctl` or `lservices` in the meantime.
 
 ## Users
 
-`luser` manages users and groups from a menu: **UserAdd**, **UserDel**, **UserEdit**, **GroupAdd**,
-**GroupDel** and **GroupEdit**. For most changes it shows the command it is about to run
-(`useradd`, `usermod`, `userdel`, `groupadd` and so on) and asks you to confirm.
+`luser` manages users and groups from a menu. Before most changes it shows the commands it is about
+to run (`useradd`, `usermod`, `groupadd` and so on) and asks you to confirm.
 
-- **UserAdd** asks for the user name, a primary group (an existing one or a new one) and the home
-  directory. A "Normal" user gets the first free user ID and `/bin/bash` as shell. The new user then
-  opens in **UserEdit**, so you can set the password.
-- **UserEdit** changes the password, secondary groups, home directory, shell and full name, and locks
-  or unlocks the account.
-- **UserDel** removes only the user, or also the files in their home directory, or every file they own
-  on the system.
+**Users** lists the accounts with their groups and SSH keys. System accounts, the ones services run
+as, are hidden until you choose **Show system**.
+
+- **Add** asks for the user name, full name, shell and password. Leave the password blank to allow
+  only SSH keys. The next screen has the home directory, the groups and whether the user can use
+  `sudo`. Choose **Create** when it looks right. The new user then opens, so you can add an SSH key.
+- **Open** shows one user. Pick a line to change it: name and home directory (**Details**),
+  password, shell, groups, SSH keys, `sudo`, or whether the user can log in at all (**Login**).
+- **Delete**, on the user's own screen, asks whether to keep the home directory or delete it along
+  with the mailbox. Files the user owns elsewhere are kept.
+
+**Groups** works the same way: add a group, or open one to change its members, rename it or delete
+it. A group that is some user's primary group can't be deleted.
+
+`luser` can only give access to `sudo` if the `sudo` module is installed. It writes one file per
+user, `/etc/sudoers.d/luser-<name>`, and the user needs a password to use `sudo`.
 
 With plain commands:
 
