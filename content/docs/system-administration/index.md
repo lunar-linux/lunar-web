@@ -63,8 +63,7 @@ userdel -r alice                # remove alice and the home directory
 ### Locking an account
 
 `passwd -l` and `usermod -L` lock only the password: with PAM, the user can still log in with an SSH
-key. The lock option in **UserEdit** uses `passwd -l`, so it has the same limit. To block both, lock
-the password and expire the account:
+key. To block both, lock the password and expire the account:
 
 ```bash
 usermod -L -e 1 alice    # no login with a password or an SSH key
@@ -73,6 +72,9 @@ usermod -U -e "" alice   # undo
 
 If the account never had a password, undo it with `usermod -e "" alice`. Programs that are already
 running are not stopped.
+
+In `luser`, open the user and choose **Login**: it disables or enables the account with these same
+commands.
 
 ## Network
 
