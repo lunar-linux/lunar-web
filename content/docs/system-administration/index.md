@@ -3,7 +3,7 @@ title: "System Administration"
 description: "Running a Lunar system day to day: services, users, network, time zone, kernel updates, Lunar's settings, logs and cleanup"
 category: "system-administration"
 order: 1
-lastUpdated: 2026-11-30
+lastUpdated: 2026-12-27
 tags: [system-administration, systemd, services, users, network, kernel, lunar]
 ---
 
@@ -59,6 +59,20 @@ passwd alice                    # set the password
 usermod -aG audio alice         # add alice to a secondary group
 userdel -r alice                # remove alice and the home directory
 ```
+
+### Locking an account
+
+`passwd -l` and `usermod -L` lock only the password: with PAM, the user can still log in with an SSH
+key. The lock option in **UserEdit** uses `passwd -l`, so it has the same limit. To block both, lock
+the password and expire the account:
+
+```bash
+usermod -L -e 1 alice    # no login with a password or an SSH key
+usermod -U -e "" alice   # undo
+```
+
+If the account never had a password, undo it with `usermod -e "" alice`. Programs that are already
+running are not stopped.
 
 ## Network
 
