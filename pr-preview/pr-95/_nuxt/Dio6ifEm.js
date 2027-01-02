@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{K as e,U as s,Y as i,dt as r,n,st as a}from"#entry";import{n as o,t}from"./BVm85UZc.js";var c={},l={class:`flex min-h-screen flex-col`},u={id:`main`,tabindex:`-1`,class:`flex-1 pt-24 outline-none`},d=n(c,[[`render`,function(n,c){return a(),e(`div`,l,[c[0]||=s(`a`,{href:`#main`,class:`sr-only rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[70]`},` Skip to content `,-1),i(o),s(`main`,u,[r(n.$slots,`default`)]),i(t)])}]]);export{d as default};

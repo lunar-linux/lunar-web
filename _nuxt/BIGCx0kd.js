@@ -1,0 +1,1 @@
+import{K as e,dt as t,n,st as r}from"#entry";var i=Object.assign(n({},[[`render`,function(n,i){return r(),e(`code`,null,[t(n.$slots,`default`)])}]]),{__name:`ProseCode`});export{i as default};
